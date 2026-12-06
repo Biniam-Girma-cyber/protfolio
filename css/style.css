@@ -4,6 +4,14 @@
        =================================*/
 
  /* -----------Base ------------ */
+ *{
+    box-sizing: border-box;
+    /* width includes padding and border */
+ }
+
+ body {
+    margin: 0;
+ }
 html{
    font-size: 16px;
 }
@@ -14,12 +22,29 @@ html{
          font-size: 1rem;
          line-height: 1.6;
  }
+
 h1{
    color: #1f5fa8;
    font-size: 2.5rem;
    text-align: center;
    font-weight:700;
    text-shadow:2px 2px 5px rba(0,0,0,0.3);
+}
+main {
+   max-width: 900px;
+   margin: 0 auto;
+   padding: 0 1rem;
+}
+
+header {
+   text-align: center;
+   padding: 2rem 1rem;
+}
+
+footer {
+   text-align: center;
+   padding: 1.5rem 1rem;
+   margin-top: 3rem;
 }
 h2{
    color: rgb(31, 95, 168);
@@ -99,6 +124,20 @@ header p {
 header .tagline {
    color: purple;
 }
+main {
+max-width: 900px;
+margin: 0 auto;
+padding: 0 1rem;
+}
+header {
+text-align: center;
+padding: 2rem 1rem;
+}
+footer {
+text-align: center;
+padding: 1.5rem 1rem;
+margin-top: 3rem;
+}
 input[type="text"],
 input[type="email"],
 input[type="number"],
@@ -176,3 +215,95 @@ ol li:first-child {
 tbody tr:nth-child(even) {
    background-color: #eef2f7;
 }
+#logo,
+header img {
+   display: block;
+   margin: 0 auto 1rem;
+}
+
+header img {
+   border: 4px solid white;
+   border-radius: 50%;
+}
+nav a {
+   display: inline-block;
+   padding: 0.5rem 1rem;
+   margin: 0.25rem;
+   border: 2px solid #1f5fa8;
+}
+label[for^="lvl"] {
+   display: inline-block;
+   width: 7rem;
+}
+section,
+aside {
+   margin: 2rem 0;
+   padding: 1.5rem;
+}
+
+aside {
+   border-left: 6px solid hsl(37, 91%, 55%);
+}
+
+.card {
+   padding: 1rem 1.5rem;
+   margin: 1rem 0;
+border: 1px solid #d5dde8;
+}
+
+.card img,
+video {
+   display: block;
+   max-width: 100%;
+   /* never wider than the card */
+   height: auto;
+   /* keep the proportions */
+}
+
+iframe {
+   display: block;
+   max-width: 100%;
+   /* no height: auto here, iframes have no natural height */
+}
+
+.btn {
+   padding: 0.6rem 1.2rem;
+   margin: 0.5rem 0.25rem 0 0;
+}
+
+fieldset {
+   margin: 0 0 1rem;
+   padding: 1rem;
+   border: 2px solid #d5dde8;
+}
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+   padding: 0.4rem;
+}
+
+table {
+   border-collapse: collapse;
+   /* one line between cells, like cellspacing=&quot;0&quot; */
+   margin: 1rem 0;
+   background-color: white;
+}
+
+th,
+td {
+   border: 1px solid #c5d0de;
+   /* like border=&quot;1&quot; */
+   padding: 0.5rem 0.75rem;
+   /* like cellpadding */
+}
+
+caption {
+   font-weight: 600;
+      padding: 0.5rem;
+   }
+   ul ul {
+      list-style-type: square;
+   }
