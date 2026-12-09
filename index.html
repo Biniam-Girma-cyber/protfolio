@@ -14,13 +14,13 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"rel="stylesheet">
     <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="stylesheet" href="./css/style.css">
     <title>Biniam Girma | Portfolio</title>
 </head>
 <body>
+    <header id="top"> 
 <canvas id="myLogo" width="120" height="120">
     Biniam Girma logo
 </canvas>
@@ -32,37 +32,29 @@
     Software Engineering student and aspiring web developer.
 </p>
 
-<button type="button" class="btn" onclick="...">
-    Hire me
-</button>
-
-<article class="card">
-    <!-- All three project articles -->
+<article>
+    <button type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
 </article>
 
-<button type="submit" class="btn">
-    Send Message
-</button>
 
-<button type="reset" class="btn btn-secondary">
-    Clear
-</button>
-<button type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+
+
 <dialog id="hireDialog">
     <h2>Available for internships</h2>
     <p>I am available for internships and freelance web projects from June 2027.</p>
     <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf" download>download my CV</a>.</p>
     <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
 </dialog>
+
+</header>
 <nav>
     <a href="#about">About</a> |
-    <a href="#skills">Skills</a> | 
+    <a href="#skills">Skills</a> |
     <a href="#project">Projects</a> |
     <a href="#education">Education</a> |
     <a href="#contact">Contact</a> |
     <a href="projects.html">All Projects</a>
 </nav>
-</header>
 <main>
 <section id="about">
     <h2>About Me</h2>
@@ -175,16 +167,43 @@
 </canvas>
 <section id="project">
     <h2>Projects</h2>
-<article>
+<article class="card"> 
+    <h3>Library Management System <span class="badge">New</span></h3>
+
     <h3>Prodexa</h3>
     <img src="images/product_management_system.jpg" alt="Prodexa project preview" width="220">
 <p>It is product_management_system which is online shoping platform</p>
 </article>
     <h3>FindBack</h3>
-    <article>
+    <article class="card">
     <img src="images/findback.jpg" alt="FindBack project preview" width="220">
   <p>Itis find and lost web based platform for Addis Ababa</p>
 </article>
+    
+    <article class="card">
+         <h2>My First Program</h2>
+         <p>My First C++ Program:</p>
+    
+         <p>#include <iostream><br>
+                using namespace std;<br><br>
+    
+                int main() {<br>
+                    cout << "Hello, World!" << endl;<br>
+                        cout <p< "I want to become a Full-Stack Developer!" <; endl;<br><br>
+    
+                            return 0;<br><br>
+                </p>
+                            <p>My first Python program was print("Hello, World!").<br><br>
+    
+                            Here is a simple loop:<br><br> int i =0; i<3;i++
+    
+                            for i in range(3):<br><br>
+                                print("Hello", i)</p>
+
+                          <pre>  # this loop prints a greeting three times, once for each</pre>
+                        }</p>
+    
+    </article>
     <p><a href="projects.html">View project details</a></p>
 </section>
  
@@ -358,8 +377,12 @@ title="Map of my university campus">
             <input type="checkbox" id="copy" name="copy" value="yes">
             <label for="copy">Send me a copy of this message</label>
     </fieldset>
-        <button type="submit">Send Message</button>
-        <button type="reset">Clear</button>
+    <button type="submit" class="btn">
+        Send Message
+    </button>
+    <button type="reset" class="btn btn-secondary">
+        Clear
+    </button>
 </form>
 </section>
 
@@ -441,5 +464,6 @@ title="Map of my university campus">
     });
 
 </script>
+<a href="#top" class="back-to-top">↑ Top</a>
 </body>
 </html>
