@@ -8,19 +8,16 @@
     box-sizing: border-box;
     /* width includes padding and border */
  }
-
- body {
-    margin: 0;
- }
 html{
    font-size: 16px;
 }
-   body {
-         background-color: #f4f6f9;
-         color: #22313f;
-         font-family:'Poppins',Arial, sans-serif;
-         font-size: 1rem;
-         line-height: 1.6;
+ body {
+   background-color: #f4f6f9;
+   color: #22313f;
+   font-family:'Poppins',Arial, sans-serif;
+   font-size: 1rem;
+   line-height: 1.6;
+   margin: auto;
  }
 
 h1{
@@ -32,7 +29,7 @@ h1{
 }
 main {
    max-width: 900px;
-   margin: 0 auto;
+   margin:  auto;
    padding: 0 1rem;
 }
 
@@ -235,8 +232,7 @@ label[for^="lvl"] {
    display: inline-block;
    width: 7rem;
 }
-section,
-aside {
+section, aside {
    margin: 2rem 0;
    padding: 1.5rem;
 }
@@ -287,7 +283,6 @@ textarea {
 
 table {
    border-collapse: collapse;
-   /* one line between cells, like cellspacing=&quot;0&quot; */
    margin: 1rem 0;
    background-color: white;
 }
@@ -295,9 +290,9 @@ table {
 th,
 td {
    border: 1px solid #c5d0de;
-   /* like border=&quot;1&quot; */
+ 
    padding: 0.5rem 0.75rem;
-   /* like cellpadding */
+    
 }
 
 caption {
@@ -307,47 +302,45 @@ caption {
    ul ul {
       list-style-type: square;
    }
+
    /* .......Header...*/
-   header{
-      background-image: url("../images/pattern.png&"),
-            linear-gradient(135deg, #1f5fa8, #0b2d55);
-         color: white;
+   header {
+      background-image: url("../images/pattern.jpg"), linear-gradient(135deg, #1f5fa8, #0b2d55);
+   color: white;
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+   min-height: 450px;
    }
 
-      header h1 {
+header h1 {
          color: white;
-         /* beats h1 (1 point) */
       }
    
-      header .tagline {
+header .tagline {
          color: rgba(255, 255, 255, 0.85);
-         /* 85% white */
       }
    
-      header nav a:link,
-      header nav a:visited {
-         color: white;
-         /* beats a:link (11 points) */
-         border-color: rgba(255, 255, 255, 0.6);
+header nav a:link,
+header nav a:visited {
+   color: white;
+   border-color: rgba(255, 255, 255, 0.6);
       }
-   
-      header nav a:hover {
+header nav a:hover {
          background-color: rgba(255, 255, 255, 0.15);
       }
    
-      header .btn {
+header .btn {
          background-color: hsl(37, 91%, 55%);
          color: #22313f;
       }
 
-            #contact {
-               background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255,
-                        0.88)),
-                  url("../images/contact-bg.jpg");
-               background-size: cover;
-               background-position: center;
-               background-attachment: fixed;
-            }
+#contact {
+   background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)),url("../images/contact-bg.jpg");
+   background-size: cover;
+   background-position: center;
+   background-attachment: fixed;
+    }
 
  aside {
     background-image: radial-gradient(circle at top left, #fff3dc, white 70%);
@@ -356,11 +349,13 @@ caption {
  footer {
     background-color: #22313f;
     color: rgba(255, 255, 255, 0.8);
+    color:white;    
+
  }
 
  dialog::backdrop {
     background-color: rgba(11, 45, 85, 0.6);
-    /* blue-tinted dimming */
+  
  }
 
 .card img {
@@ -369,4 +364,17 @@ caption {
 
 .card:hover img {
    opacity: 1;
+}
+.screenshot {
+   float: right;
+   width: 45%;
+   margin: 0 0 1rem 1.5rem;
+}
+.card h3,
+.card details {
+   clear: both;
+}
+
+.card {
+   /* overflow: auto; */
 }
